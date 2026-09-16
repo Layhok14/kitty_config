@@ -3,6 +3,7 @@
 # File containing the current theme configuration
 CURRENT_THEME_CONF="$HOME/.config/kitty/current-theme.conf"
 
+listen_on unix:~/.config/kitty/.kitty_socket
 # Array of available themes
 THEMES=(
   "cyberdream.conf"

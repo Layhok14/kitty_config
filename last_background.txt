@@ -1,1 +1,1 @@
-~/.config/kitty/backgrounds/datacenter_dark.png
+/home/annoy/.config/kitty/backgrounds/stare.png
